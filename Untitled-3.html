@@ -1,0 +1,106 @@
+// ...existing code...
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>موقعي - الطاقة المتجددة</title>
+    <style>
+        :root { --accent:#dd7d1d; --dark:#2d2b2b; --bg:#f8b15a; }
+        body { font-family: Tahoma, Arial, sans-serif; background-color: var(--bg); margin: 0; color: #222; }
+        header { background-color: var(--accent); color: #fff; padding: 20px; text-align: center; }
+        nav { background-color: #333; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 12px; text-decoration: none; font-weight: 600; }
+        nav a:hover { text-decoration: underline; }
+        main { padding: 30px; max-width: 1100px; margin: 0 auto; }
+        .hero p { margin: 8px 0 18px; }
+        .projects { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 8px; }
+        figure { background: #fff; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,.08); margin: 0; }
+        figure img { width: 100%; height: 200px; object-fit: cover; display: block; }
+        figcaption { padding: 12px; text-align: right; direction: rtl; }
+        .services ul { text-align: right; display: inline-block; padding-left: 18px; margin: 0; }
+        form { background: #fff; padding: 16px; border-radius: 6px; display: inline-block; width: 100%; max-width: 520px; box-shadow: 0 2px 6px rgba(0,0,0,.06); }
+        form input, form textarea, form button { display: block; width: 100%; box-sizing: border-box; margin: 8px 0; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        form button { background: var(--accent); color: #fff; border: none; cursor: pointer; font-weight: 700; }
+        footer { background-color: var(--dark); color: white; text-align: center; padding: 12px; position: relative; bottom: 0; width: 100%; margin-top: 24px; }
+        @media (max-width:600px){ figure img{height:140px} }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>مرحبًا بك 🌐</h1>
+        <h2>متخصصون في حلول مستدامة للطاقة البديلة</h2>
+    </header>
+
+    <nav aria-label="القوائم الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="projects.html">المشاريع</a>
+        <a href="services.html">خدماتنا</a>
+        <a href="contact.html">تواصل معنا</a>
+    </nav>
+
+    <main>
+        <section class="hero" aria-labelledby="welcome">
+            <h2 id="welcome">أهلاً بك!</h2>
+            <p>موقع عرض نماذج مشاريعنا في الطاقة الشمسية، طاقة الرياح وحلول تخزين الطاقة. يمكن للعميل الاطلاع على صور موجزة لكل مشروع والوصف.</p>
+        </section>
+
+        <section aria-labelledby="projects" class="projects-section">
+            <h2 id="projects">مشاريعنا المميزة</h2>
+            <div class="projects" role="list">
+                <figure role="listitem">
+                    <img src="projects/solar-park.jpg" alt="محطة طاقة شمسية حقلية — حقل ألواح شمسية واسع">
+                    <figcaption>
+                        <strong>محطة الطاقة الشمسية - حقل شمسية</strong>
+                        <p>محطة بقدرة 5 ميجاوات مع تتبع شمسي وتحليل موقعي لتوليد أعلى طاقة.</p>
+                    </figcaption>
+                </figure>
+
+                <figure role="listitem">
+                    <img src="projects/wind-turbine.jpg" alt="توربينات رياح في موقع مرتفع — صف توربينات رياح">
+                    <figcaption>
+                        <strong>مزارع رياح صغيرة</strong>
+                        <p>مشروع مولدات رياح موجه للمناطق الريفية بقدرات متوسطة، تصميم مقاوم للرياح المحلية.</p>
+                    </figcaption>
+                </figure>
+
+                    <img src="projects/battery-storage.jpg" alt="خزانات بطاريات لمشروع تخزين طاقة — وحدات بطاريات مركبة">
+                    <figcaption>
+                        <strong>حلول تخزين الطاقة</strong>
+                        <p>أنظمة بطاريات لتخزين الطاقة الشمسية والرياح مع إدارة ذكية لتحسين الاستهلاك.</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <video source src="mina.mp4" tapy="video/mp4" width="300" height="300" controls
+        poster="6.png"></video>
+        <section class="services" aria-labelledby="services">
+            <h2 id="services">خدماتنا</h2>
+            <ul>
+                <li>تصميم وتوريد أنظمة شمسية متكاملة</li>
+                <li>تطوير محطات رياح صغيرة ومتكاملة</li>
+                <li>حلول تخزين الطاقة وإدارة الشبكات الصغيرة</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="contact" style="margin-top:20px;">
+            <h2 id="contact">تواصل معنا</h2>
+            <form onsubmit="alert('تم إرسال الرسالة تجريبيًا — ضع action/mailto عند النشر'); return false;">
+                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <textarea placeholder="اكتب رسالتك هنا..." rows="5"></textarea>
+                <button type="submit">إرسال</button>
+            </form>
+        </section>
+    </main>
+
+    <a href="https://www.facebook.com/" target="_blank" ></a>
+
+    <footer>
+        <p>© 2025 جميع الحقوق محفوظة - م. مينا أمبارك</p>
+    </footer>
+</body>
+</html>
+// ...existing code...
